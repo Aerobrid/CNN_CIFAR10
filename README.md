@@ -1,11 +1,10 @@
 # CIFAR-10 Image Classifier
 
-
 Custom CNN built from scratch with PyTorch, trained on CIFAR-10.
 
 ## 🚀 Live Model Serving
 
-This project includes a Gradio-powered web app for live image classification. You can launch an interactive demo locally to upload your own images and see predictions in real time.
+Includes a Gradio-powered web app for live image classification. You can launch an interactive demo locally to upload your own images and see predictions in real time.
 
 ### How to Run the Demo
 
